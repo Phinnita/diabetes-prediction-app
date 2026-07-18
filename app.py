@@ -3,7 +3,7 @@ import numpy as np
 import joblib
 
 # 1. Set หน้าตาและธีมเบื้องต้นของเว็บเบราว์เซอร์
-st.set_page_config(page_title="AI Diabetes Screen - Green Theme", page_icon="🟢", layout="centered")
+st.set_page_config(page_title="AI Diabetes Screen - Green Theme", layout="centered")
 
 # ตกแต่งสไตล์ CSS ปรับโทนสีเขียวและหน้าตาปุ่มให้สวยงามเป็นมิตร
 st.markdown("""
